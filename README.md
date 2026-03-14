@@ -2,7 +2,7 @@
 
 Aplikasi web sederhana berbasis Flask untuk mengelola presensi mahasiswa di dalam satu jaringan WiFi yang sama. Aplikasi ini dilengkapi dengan proteksi pengisian ganda melalui Database dan Cookies, serta fitur ekspor data ke Excel.
 
-## 🚀 Fitur Utama
+## Fitur Utama
 - **Presensi Real-time:** Mahasiswa mengisi Nama, NRP, dan Departemen melalui HP/Laptop.
 - **Proteksi Ganda:** 
   - Mencegah NRP yang sama absen dua kali di hari yang sama (Database level).
@@ -13,7 +13,7 @@ Aplikasi web sederhana berbasis Flask untuk mengelola presensi mahasiswa di dala
 
 ---
 
-## 🛠️ Persyaratan Sistem
+## Persyaratan Sistem
 Pastikan laptop sudah terinstall **Python 3**. Modul yang dibutuhkan antara lain:
 - Flask
 - Pandas
@@ -52,7 +52,7 @@ python3 -m gunicorn -w 4 -b 0.0.0.0:5000 app:app
 
 ---
 
-## 📂 Struktur File
+## Struktur File
 - `app.py`: Logika utama aplikasi (Flask).
 - `presensi.db`: File database SQLite (menyimpan data kehadiran).
 - `schema.sql`: Struktur tabel database.
