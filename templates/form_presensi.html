@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Presensi</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 30px; }
+        form { max-width: 400px; margin: auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+        label { display: block; margin-bottom: 5px; text-align: left; font-weight: bold; }
+        input { width: 100%; box-sizing: border-box; font-size: 1.1em; padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; }
+        button { font-size: 1.2em; padding: 10px 20px; width: 100%; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>Formulir Kehadiran</h1>
+    <form method="post" action="/absen">
+        <label for="nama">Nama Lengkap:</label>
+        <input type="text" id="nama" name="nama" required>
+
+        <label for="nrp">NRP :</label>
+        <input type="text" id="nrp" name="nrp" required>
+
+        <label for="departemen">Departemen:</label>
+        <input type="text" id="departemen" name="departemen" required>
+        
+        <br>
+        <button type="submit">Kirim Kehadiran</button>
+    </form>
+</body>
+</html>

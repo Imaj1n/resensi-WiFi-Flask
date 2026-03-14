@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Presensi Dosen</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 20px; }
+        .instruction { background-color: #e7f3fe; border-left: 6px solid #2196F3; padding: 20px; margin: 20px auto; max-width: 80%; text-align: left;}
+        table { margin: 40px auto; border-collapse: collapse; width: 80%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>Dashboard Presensi</h1>
+    
+    <div class="instruction">
+        <h3>Instruksi untuk Mahasiswa</h3>
+        <p>Setelah hotspot aktif, minta mahasiswa untuk membuka browser dan mengakses alamat:</p>
+        <p><strong>http://[ALAMAT_IP_ANDA]:5000/absen</strong></p>
+    </div>
+
+    <hr>
+    <h2>Riwayat Presensi</h2>
+    
+    <!-- Tombol Download Excel -->
+    <a href="/download_excel" style="text-decoration: none; padding: 10px 15px; background-color: #4CAF50; color: white; border-radius: 5px; font-weight: bold; margin-bottom: 20px; display: inline-block;">
+        Unduh Excel Data Presensi
+    </a>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Waktu</th>
+                <th>Nama</th>
+                <th>NRP</th>
+                <th>Departemen</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for p in semua_presensi %}
+            <tr>
+                <td>{{ p['waktu'] }}</td>
+                <td>{{ p['nama'] }}</td>
+                <td>{{ p['nrp'] }}</td>
+                <td>{{ p['departemen'] }}</td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="4">Belum ada data presensi.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
